@@ -63,6 +63,8 @@ nitec, TheRazerMD, Fakemichau, Keu, By-U, Atsy, san9, Cryio
 | **OptiPatcher** | https://github.com/optiscaler/OptiPatcher |
 | **Unreal 5 G/I Fix** | https://github.com/alxn1/d3d12-proxy |
 | **REFramework** | https://github.com/praydog/reframework-nightly/releases |
+| **ReShade** | https://github.com/crosire/reshade |
+| **Luma Framework** | https://github.com/Filoppi/Luma-Framework |
 
 ---
 
@@ -72,7 +74,7 @@ nitec, TheRazerMD, Fakemichau, Keu, By-U, Atsy, san9, Cryio
 
 **OptiClick Data:** OptiClick's original game compatibility data, GPU configurations, and installation profiles are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Non-commercial reuse is permitted with attribution; commercial reuse of protected materials requires separate permission. See the [Data License](DATA-LICENSE.md).
 
-Third-party software and assets are governed by their respective licenses.
+**Third-party components:** Third-party software and assets are governed by their respective licenses. See [Third-Party Licenses](THIRD-PARTY-LICENSES.md) for the ReShade and Luma Framework license notices.
 
 ---
 
